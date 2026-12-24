@@ -8,7 +8,14 @@ sudo boxlift plan boxlift.yaml    # on the new server, shows what would change
 sudo boxlift apply boxlift.yaml   # does it, after asking
 ```
 
-Works on Ubuntu and Debian. Build with `cargo build --release` on Linux.
+Works on Ubuntu and Debian.
+
+## Install
+
+```bash
+curl -fsSL "https://github.com/hasirciogluhq/boxlift/releases/latest/download/boxlift-$(uname -m)-linux.tar.gz" \
+  | sudo tar -xz -C /usr/local/bin boxlift
+```
 
 ## What it copies
 
