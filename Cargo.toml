@@ -1,0 +1,17 @@
+[package]
+name = "boxlift"
+version = "0.1.0"
+edition = "2024"
+description = "Turn a running Linux server into an editable setup file and rebuild it anywhere."
+repository = "https://github.com/hasirciogluhq/boxlift"
+publish = false
+
+[dependencies]
+anyhow = "1.0.105"
+base64 = "0.23.1"
+clap = { version = "4.6.10", features = ["derive"] }
+md5 = "0.8.1"
+regex = "1.13.2"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+serde_yaml_ng = "0.10.0"
