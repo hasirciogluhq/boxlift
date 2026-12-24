@@ -4,8 +4,7 @@
   "include-component-in-tag": false,
   "packages": {
     ".": {
-      "package-name": "boxlift",
-      "initial-version": "1.0.0"
+      "package-name": "boxlift"
     }
   }
 }
