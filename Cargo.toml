@@ -1,6 +1,6 @@
 [package]
 name = "boxlift"
-version = "0.1.0"
+version = "1.0.0"
 edition = "2024"
 description = "Turn a running Linux server into an editable setup file and rebuild it anywhere."
 repository = "https://github.com/hasirciogluhq/boxlift"
